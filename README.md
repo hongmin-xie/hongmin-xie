@@ -61,8 +61,12 @@ I am currently looking for a full-time opportunity (CDI) in Data Analytics, Data
 
 ### API & Application Development
 
-- **Linguistic Quiz API**  
-  REST API development using FastAPI for an interactive linguistic quiz application.
+### [Linguistics Quiz REST API](https://github.com/hongmin-xie/linguistics-quiz-fastapi)
+
+- Collaborative development of an educational REST API using FastAPI.
+- Dynamic quiz generation with 101 questions, 10 linguistic categories and 3 difficulty levels.
+- Input validation, error handling and interactive API documentation.
+
 
 ## Education
 
