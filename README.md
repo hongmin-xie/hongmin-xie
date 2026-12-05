@@ -48,8 +48,8 @@ I am currently looking for a full-time opportunity (CDI) in Data Analytics, Data
   107 sentence pairs, 428 LLM outputs, 82.0% best edit-level F1 and 85.05% human-validated acceptability.
 
 
-- **RAG Document Assistant**  
-  Retrieval-Augmented Generation system for document-based question answering using LangChain, ChromaDB and LLMs.
+- **[RAG Document Assistant](https://github.com/hongmin-xie/RAG-Document-Assistant)**  
+  Local RAG assistant for L’Oréal financial reports using LangChain, Hugging Face embeddings, ChromaDB, Qwen3 via Ollama REST API, and a Streamlit interface with retrieved document sources.
 
 - **Customer Review Analysis**  
   Sentiment analysis and topic modeling using CamemBERT, DistilBERT, TF-IDF and LDA.
