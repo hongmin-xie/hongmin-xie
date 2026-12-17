@@ -45,7 +45,8 @@ I am currently looking for a full-time opportunity (CDI) in Data Analytics, Data
 - **[French Grammatical Error Correction — LLM Evaluation](https://github.com/hongmin-xie/french-llm-evaluation)**  
   Master's research project conducted at Université Grenoble Alpes within the DEEPER project (LIDILEM).  
   LLM benchmarking, synthetic data augmentation, API integration, Stanza, token-level alignment and human-in-the-loop evaluation.  
-  107 sentence pairs, 428 LLM outputs, 82.0% best edit-level F1 and 85.05% human-validated acceptability.
+  107 sentence pairs, 428 LLM outputs, 82.0% best edit-level F1 and 85.05% human-validated acceptability.  
+  **[Read my Master's thesis on DUMAS](https://dumas.ccsd.cnrs.fr/dumas-05893112)**
 
 
 - **[RAG Document Assistant](https://github.com/hongmin-xie/RAG-Document-Assistant)**  
